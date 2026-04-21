@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global News</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f4f4f4;
+    }header {
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+nav {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+  </style>
+</head>
+<body><header>Global News</header><nav>
+  <a href="#">Home</a>
+  <a href="#">World</a>
+  <a href="#">Politics</a>
+  <a href="#">Technology</a>
+  <a href="#">Sports</a>
+</nav><div class="container">
+  <div class="grid"><div class="card">
+  <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c" alt="news">
+  <div class="card-content">
+    <h3>Global Leaders Meet for Climate Summit</h3>
+    <p>World leaders gather to discuss urgent climate change solutions and future sustainability plans.</p>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e" alt="news">
+  <div class="card-content">
+    <h3>Technology Advances in AI</h3>
+    <p>New breakthroughs in artificial intelligence are transforming industries worldwide.</p>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="news">
+  <div class="card-content">
+    <h3>Tourism Booms After Pandemic</h3>
+    <p>Travel destinations see record visitors as global tourism recovers strongly.</p>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="news">
+  <div class="card-content">
+    <h3>Space Exploration Milestone</h3>
+    <p>Scientists celebrate a major achievement in space missions and interplanetary research.</p>
+  </div>
+</div>
+
+  </div>
+</div><footer>
+  © 2026 Global News | All Rights Reserved
+</footer></body>
+</html>
